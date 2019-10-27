@@ -1,7 +1,7 @@
 ### According to data of NASA, the areas where it must be applied a wireless transmission data method are the following:
 	-“Systems engineering and integration for the reduction of wiring and connectors”.
 	-“Provision for modularity and accessibility of the vehicle”.
-        -“Alternatives to cable connectivity for designers and system operators”.
+      -“Alternatives to cable connectivity for designers and system operators”.
 
 The wiring system has different alternatives when replacing them for payload such as the implementation of a new emergency system, new components, or optical fiber, due to the increase of copper worldwide.
 
